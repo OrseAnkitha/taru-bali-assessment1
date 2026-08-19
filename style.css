@@ -1,0 +1,662 @@
+/* HERO SECTION */
+html {
+    scroll-behavior: smooth;
+}
+.hero {
+    min-height: 650px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+}
+
+
+/* Left side */
+
+.hero-text {
+    padding: 100px 10%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+
+.small-title {
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: bold;
+}
+
+
+.hero h1 {
+    font-family: Georgia, serif;
+
+    font-size: 80px;
+
+    font-weight: normal;
+
+    line-height: 0.95;
+
+    margin: 25px 0;
+}
+
+
+.hero h1 i {
+    font-weight: normal;
+}
+
+
+.description {
+    max-width: 430px;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    color: #61736c;
+}
+
+
+.hero button {
+    width: fit-content;
+
+    margin-top: 30px;
+
+    padding: 15px 25px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background-color: #173f35;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+.hero button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* Right side */
+
+.hero-product {
+    background-color: #dfe5c4;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* Bottle */
+
+.bottle {
+    width: 190px;
+
+    height: 330px;
+
+    background: linear-gradient(
+        90deg,
+        #996632,
+        #d2ad68,
+        #93612f
+    );
+
+    border-radius: 20px 20px 30px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow:
+        20px 30px 50px rgba(0, 0, 0, 0.18);
+
+    position: relative;
+}
+
+
+/* Bottle cap */
+
+.bottle::before {
+    content: "";
+
+    position: absolute;
+
+    width: 75px;
+
+    height: 55px;
+
+    background: #765226;
+
+    top: -45px;
+
+    border-radius: 6px;
+}
+
+
+/* Bottle label */
+
+.bottle-label {
+    width: 130px;
+
+    height: 190px;
+
+    background-color: #eee9d8;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    color: #173f35;
+}
+
+
+.bottle-label span {
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+
+.bottle-label strong {
+    font-family: Georgia, serif;
+
+    font-size: 60px;
+
+    line-height: 1;
+}
+
+
+.bottle-label small {
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    line-height: 1.5;
+}
+/* ABOUT SECTION */
+
+.about {
+    padding: 120px 12%;
+
+    background-color: #eee9d8;
+}
+
+
+.about h2 {
+    font-family: Georgia, serif;
+
+    font-size: 65px;
+
+    font-weight: normal;
+
+    line-height: 1;
+
+    margin: 25px 0 35px;
+}
+
+
+.about-text {
+    max-width: 600px;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #61736c;
+}
+/* PRODUCTS SECTION */
+
+.products {
+    padding: 120px 8%;
+
+    background-color: #f3f0e4;
+}
+
+
+.products h2 {
+    font-family: Georgia, serif;
+
+    font-size: 60px;
+
+    font-weight: normal;
+
+    margin: 20px 0 55px;
+}
+
+
+.product-container {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+}
+
+
+.product-card {
+    padding-bottom: 25px;
+}
+
+
+/* Product image area */
+
+.product-box {
+    height: 470px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* Oil background */
+
+.oil {
+    background-color: #d7d2b3;
+}
+
+
+/* Soap background */
+
+.soap {
+    background-color: #dce3bd;
+}
+
+
+/* Oil bottle */
+
+.oil-bottle {
+    width: 140px;
+
+    height: 290px;
+
+    background: linear-gradient(
+        90deg,
+        #986431,
+        #d4ad67,
+        #91602f
+    );
+
+    border-radius: 18px 18px 25px 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #173f35;
+
+    box-shadow:
+        15px 25px 40px rgba(0,0,0,0.15);
+}
+
+
+.oil-bottle span {
+    background: #eee9d8;
+
+    padding: 8px 15px;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+
+.oil-bottle strong {
+    background: #eee9d8;
+
+    width: 80px;
+
+    text-align: center;
+
+    font-family: Georgia, serif;
+
+    font-size: 45px;
+}
+
+
+.oil-bottle small {
+    background: #eee9d8;
+
+    width: 80px;
+
+    text-align: center;
+
+    padding-bottom: 10px;
+
+    font-size: 7px;
+
+    letter-spacing: 1px;
+}
+
+
+/* Soap */
+
+.soap-bar {
+    width: 250px;
+
+    height: 150px;
+
+    background-color: #eee9d8;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-family: Georgia, serif;
+
+    font-size: 42px;
+
+    color: #365b4a;
+
+    transform: rotate(-7deg);
+
+    box-shadow:
+        15px 25px 40px rgba(0,0,0,0.12);
+}
+
+
+.soap-bar small {
+    font-family: Arial, sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+    margin-top: 5px;
+}
+
+
+/* Product information */
+
+.product-card h3 {
+    font-family: Georgia, serif;
+
+    font-size: 28px;
+
+    font-weight: normal;
+
+    margin-top: 20px;
+}
+
+
+.product-card p {
+    color: #61736c;
+
+    margin: 8px 0 15px;
+
+    font-size: 13px;
+}
+
+
+.product-card button {
+    border: none;
+
+    background: transparent;
+
+    border-bottom: 1px solid #173f35;
+
+    padding-bottom: 5px;
+
+    color: #173f35;
+
+    cursor: pointer;
+}
+
+
+.product-card button:hover {
+    opacity: 0.5;
+}
+/* CONTACT SECTION */
+
+.contact {
+    background-color: #dce5a2;
+
+    padding: 130px 20px;
+
+    text-align: center;
+}
+
+
+.contact h2 {
+    font-family: Georgia, serif;
+
+    font-size: 80px;
+
+    font-weight: normal;
+
+    line-height: 0.95;
+
+    margin: 25px 0;
+}
+
+
+.contact-text {
+    max-width: 450px;
+
+    margin: 0 auto 30px;
+
+    color: #536860;
+
+    line-height: 1.6;
+}
+
+
+.contact button {
+    padding: 15px 25px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background-color: #173f35;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+.contact button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #12372f;
+
+    color: #f3f0e4;
+
+    text-align: center;
+
+    padding: 60px 20px;
+}
+
+
+footer h3 {
+    font-size: 25px;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 15px;
+}
+
+
+footer p {
+    margin: 10px;
+
+    opacity: 0.7;
+}
+
+
+.footer-links {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin: 25px 0;
+}
+
+
+.footer-links a {
+    color: #f3f0e4;
+
+    text-decoration: none;
+
+    font-size: 13px;
+}
+
+
+.footer-links a:hover {
+    opacity: 0.5;
+}
+
+
+.copyright {
+    font-size: 11px;
+}
+/* SCROLL ANIMATION */
+
+.about,
+.products,
+.contact {
+    animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.bottle {
+    transition: transform 0.5s ease;
+}
+
+.bottle:hover {
+    transform: translateY(-10px) rotate(2deg);
+}
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 0 6%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text {
+        padding: 70px 8%;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero-product {
+        min-height: 500px;
+    }
+
+
+    /* About */
+
+    .about {
+        padding: 80px 8%;
+    }
+
+    .about h2 {
+        font-size: 48px;
+    }
+
+
+    /* Products */
+
+    .products {
+        padding: 80px 8%;
+    }
+
+    .products h2 {
+        font-size: 45px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .product-box {
+        height: 400px;
+    }
+
+
+    /* Contact */
+
+    .contact {
+        padding: 90px 20px;
+    }
+
+    .contact h2 {
+        font-size: 55px;
+    }
+
+
+    /* Footer */
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
